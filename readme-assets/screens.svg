@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370">
+  <rect width="1200" height="370" rx="24" fill="#f3f8f6" stroke="#d5e5df" stroke-width="2"/>
+
+  <!-- Card 1: PDF Inspector & Cleaner -->
+  <g transform="translate(28, 26)">
+    <rect width="360" height="318" rx="18" fill="#ffffff" stroke="#cde0d9" stroke-width="1.5"/>
+    <rect x="20" y="20" width="76" height="28" rx="14" fill="#e3f3ec"/>
+    <text x="58" y="39" text-anchor="middle" fill="#085a47" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="800">STEP 01</text>
+    <text x="20" y="78" fill="#0e342c" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">PDF Trap Inspector</text>
+    <text x="20" y="102" fill="#4c6b63" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5">Проверка и очистка свойств PDF</text>
+
+    <rect x="20" y="122" width="320" height="114" rx="12" fill="#f7faf8" stroke="#d9e7e2"/>
+    <text x="36" y="148" fill="#123d34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">• /Info, /Metadata, XMP, APP1/13</text>
+    <text x="36" y="172" fill="#123d34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">• /JavaScript, /OpenAction, /AF</text>
+    <text x="36" y="196" fill="#123d34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">• Micro-font &amp; CropBox text traps</text>
+    <text x="36" y="220" fill="#0b6b53" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">• Reading-order &amp; contact audit</text>
+
+    <rect x="20" y="256" width="320" height="42" rx="11" fill="#075b4b"/>
+    <text x="180" y="282" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Remove Properties · Clean PDF</text>
+  </g>
+
+  <!-- Card 2: OneCopy ID Watermark & MCU Mask -->
+  <g transform="translate(420, 26)">
+    <rect width="360" height="318" rx="18" fill="#ffffff" stroke="#cde0d9" stroke-width="1.5"/>
+    <rect x="20" y="20" width="76" height="28" rx="14" fill="#e3f3ec"/>
+    <text x="58" y="39" text-anchor="middle" fill="#085a47" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="800">STEP 02</text>
+    <text x="20" y="78" fill="#0e342c" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">OneCopy ID Redaction</text>
+    <text x="20" y="102" fill="#4c6b63" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5">Маски 16×16 MCU и водяной знак</text>
+
+    <!-- Stylized ID Card Preview -->
+    <g transform="translate(20, 122)">
+      <rect width="320" height="114" rx="12" fill="#eef6f2" stroke="#b9d6cb"/>
+      <rect x="16" y="16" width="54" height="54" rx="8" fill="#bfdacf"/>
+      <rect x="84" y="18" width="130" height="12" rx="4" fill="#8cb6a7"/>
+      <!-- Solid Black MCU Redaction Bars -->
+      <rect x="84" y="40" width="196" height="18" rx="3" fill="#000000"/>
+      <rect x="12" y="80" width="296" height="24" rx="3" fill="#000000"/>
+      <text x="160" y="96" text-anchor="middle" fill="#cafa87" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">MRZ &amp; BARCODE MASKED</text>
+      <!-- Diagonal Watermark -->
+      <text x="165" y="64" text-anchor="middle" transform="rotate(-11 165 64)" fill="#075b4b" opacity="0.72" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">ONLY FOR HR · #8K4W · 2026-12-31</text>
+    </g>
+
+    <rect x="20" y="256" width="320" height="42" rx="11" fill="#104735"/>
+    <text x="180" y="282" text-anchor="middle" fill="#cafa87" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">4-Corner Align · QR Re-Scan Check</text>
+  </g>
+
+  <!-- Card 3: 7-Language Clean CV & Encrypted Profile -->
+  <g transform="translate(812, 26)">
+    <rect width="360" height="318" rx="18" fill="#ffffff" stroke="#cde0d9" stroke-width="1.5"/>
+    <rect x="20" y="20" width="76" height="28" rx="14" fill="#e3f3ec"/>
+    <text x="58" y="39" text-anchor="middle" fill="#085a47" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="800">STEP 03</text>
+    <text x="20" y="78" fill="#0e342c" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="21" font-weight="800">Clean CV &amp; Packet</text>
+    <text x="20" y="102" fill="#4c6b63" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13.5">Резюме на 7 языках и проверка вакансий</text>
+
+    <rect x="20" y="122" width="320" height="114" rx="12" fill="#f7faf8" stroke="#d9e7e2"/>
+    <text x="36" y="148" fill="#123d34" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• EN · RU · DE · ES · 日本語 · 한국어 · 繁體中文</text>
+    <text x="36" y="172" fill="#123d34" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• HarfBuzz WASM CJK font subsetting</text>
+    <text x="36" y="196" fill="#123d34" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• Strict &lt; 1 / 2 / 2.5 MB portal fit</text>
+    <text x="36" y="220" fill="#0b6b53" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">• PBKDF2-SHA512 .spprofile container</text>
+
+    <rect x="20" y="256" width="320" height="42" rx="11" fill="#075b4b"/>
+    <text x="180" y="282" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">A4 / US Letter · SHA-256 Receipt</text>
+  </g>
+</svg>

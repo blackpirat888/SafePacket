@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#072e25"/>
+      <stop offset="55%" stop-color="#0b4a3c"/>
+      <stop offset="100%" stop-color="#10624f"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7fbf9"/>
+      <stop offset="100%" stop-color="#e8f3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="400" rx="28" fill="url(#bg)"/>
+  <circle cx="1080" cy="60" r="190" fill="#167860" opacity="0.25"/>
+  <circle cx="740" cy="360" r="150" fill="#cafa87" opacity="0.08"/>
+
+  <!-- Colibri Labs Pill -->
+  <g transform="translate(52, 38)">
+    <rect width="318" height="36" rx="18" fill="#0d5846" stroke="#2c8a72" stroke-width="1.5"/>
+    <g transform="translate(10, 6) scale(0.6)">
+      <rect width="40" height="40" rx="10" fill="#104735"/>
+      <path d="M5 8L26 17L16 21Z M16 22L28 16L36 16L29 19L12 33Z" fill="#cafa87"/>
+      <path d="M14 6L24 10L26 16Z" fill="#ffffff"/>
+    </g>
+    <text x="44" y="23" fill="#cafa87" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">COLIBRI LABS · OFFLINE SUITE</text>
+  </g>
+
+  <!-- SafePacket App Icon + Title -->
+  <g transform="translate(52, 94)">
+    <rect width="74" height="74" rx="19" fill="#075b4b" stroke="#8adabd" stroke-width="2"/>
+    <path d="M18.5 13.3h24.4l13.3 13.3v33.3H18.5z" fill="#f6fff9"/>
+    <path d="M42.9 13.3v13.3h13.3" fill="#8adabd"/>
+    <path d="M28.1 40l7.4 7.4 12.6-14.8" fill="none" stroke="#05755c" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="94" y="53" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="50" font-weight="800">SafePacket</text>
+    <rect x="380" y="21" width="64" height="29" rx="14.5" fill="#cafa87"/>
+    <text x="412" y="40" text-anchor="middle" fill="#09382d" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">v1.0</text>
+  </g>
+
+  <!-- Taglines EN + RU (constrained cleanly within x=52..730) -->
+  <text x="52" y="204" fill="#e9f7f2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">Inspect PDFs, build clean 7-language CVs</text>
+  <text x="52" y="230" fill="#e9f7f2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700">&amp; watermark ID copies 100% locally in browser</text>
+  <text x="52" y="262" fill="#a9d7c8" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400">Проверка скрытых свойств PDF, чистое резюме и защищённые</text>
+  <text x="52" y="283" fill="#a9d7c8" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400">копии документов с водяным знаком без отправки на сервер</text>
+
+  <!-- Feature Pills Bottom Left (fits cleanly inside x=52..734) -->
+  <g transform="translate(52, 316)" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">
+    <rect x="0" y="0" width="166" height="36" rx="11" fill="#093b30" stroke="#368f78"/>
+    <text x="83" y="23" text-anchor="middle" fill="#cafa87">connect-src 'none'</text>
+
+    <rect x="178" y="0" width="162" height="36" rx="11" fill="#093b30" stroke="#368f78"/>
+    <text x="259" y="23" text-anchor="middle" fill="#ffffff">7 Languages + CJK</text>
+
+    <rect x="352" y="0" width="160" height="36" rx="11" fill="#093b30" stroke="#368f78"/>
+    <text x="432" y="23" text-anchor="middle" fill="#ffffff">16×16 MCU Masks</text>
+
+    <rect x="524" y="0" width="152" height="36" rx="11" fill="#093b30" stroke="#368f78"/>
+    <text x="600" y="23" text-anchor="middle" fill="#ffffff">AES-256-GCM</text>
+  </g>
+
+  <!-- Right Floating Verification Card Mockup -->
+  <g transform="translate(780, 48)">
+    <rect width="368" height="304" rx="22" fill="url(#cardBg)" stroke="#9fd3c2" stroke-width="2"/>
+    <rect x="20" y="22" width="328" height="44" rx="12" fill="#084c3e"/>
+    <circle cx="42" cy="44" r="6" fill="#cafa87"/>
+    <text x="58" y="49" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" font-weight="700">CV_2027.pdf · &lt; 2 000 000 B ✓</text>
+
+    <g transform="translate(20, 84)" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="14">
+      <rect width="328" height="44" rx="10" fill="#ffffff" stroke="#cde2da"/>
+      <text x="14" y="27" fill="#0d3b32" font-weight="700">Info / XMP / EXIF</text>
+      <text x="314" y="27" text-anchor="end" fill="#0b6b53" font-weight="700">Stripped ✓</text>
+
+      <rect y="54" width="328" height="44" rx="10" fill="#ffffff" stroke="#cde2da"/>
+      <text x="14" y="81" fill="#0d3b32" font-weight="700">JS / AcroForm / Hidden</text>
+      <text x="314" y="81" text-anchor="end" fill="#0b6b53" font-weight="700">Verified ✓</text>
+
+      <rect y="108" width="328" height="44" rx="10" fill="#ffffff" stroke="#cde2da"/>
+      <text x="14" y="135" fill="#0d3b32" font-weight="700">OneCopy QR / MRZ Mask</text>
+      <text x="314" y="135" text-anchor="end" fill="#0b6b53" font-weight="700">RGB ≤ 18 ✓</text>
+    </g>
+
+    <rect x="20" y="248" width="328" height="36" rx="10" fill="#dcf2e8"/>
+    <text x="184" y="271" text-anchor="middle" fill="#084c3e" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">SHA-256 · 0 NETWORK REQUESTS</text>
+  </g>
+</svg>

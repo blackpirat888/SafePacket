@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 54" width="292" height="54">
+  <rect x="1" y="1" width="290" height="52" rx="14" fill="#152320" stroke="#354d46" stroke-width="1.5"/>
+  <text x="20" y="21" fill="#9ab5ad" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">APP STORE</text>
+  <text x="20" y="40" fill="#e5f0ec" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800">iOS App</text>
+  <rect x="158" y="15" width="118" height="24" rx="12" fill="#2c3e38" stroke="#d9a441" stroke-width="1"/><text x="217.0" y="31" text-anchor="middle" fill="#f6c96b" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800">IN DEVELOPMENT</text>
+</svg>
